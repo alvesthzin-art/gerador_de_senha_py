@@ -1,4 +1,4 @@
-## 🔐 1. Gerador de Senhas Seguras
+## 🔐 Gerador de Senhas Seguras
 Um script simples que gera senhas aleatórias utilizando uma combinação de letras (maiúsculas e minúsculas), números e caracteres especiais.
 
 ### Conceitos aplicados:
@@ -8,7 +8,7 @@ Um script simples que gera senhas aleatórias utilizando uma combinação de let
 * **Funções:** Encapsulamento da lógica para facilitar a reutilização do código.
 
 
-
+--------------------
 
 👨‍💻 Desenvolvedor
 <table style="border: none;">
